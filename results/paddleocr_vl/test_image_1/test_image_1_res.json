@@ -1,0 +1,103 @@
+{
+    "input_path": "assets/images/test_image_1.jpg",
+    "page_index": null,
+    "page_count": null,
+    "width": 979,
+    "height": 1206,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ]
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "header",
+            "block_content": "☐",
+            "block_bbox": [
+                249,
+                39,
+                335,
+                104
+            ],
+            "block_id": 0,
+            "block_order": null,
+            "group_id": 0
+        },
+        {
+            "block_label": "table",
+            "block_content": "<table><tr><td colspan=\"8\">전라남도 고흥군 금산면 선진리 351번지</td></tr><tr><td>구분</td><td>성  명</td><td>출생연월일</td><td>주민등록번호</td><td>성별</td><td>본</td><td colspan=\"2\">금산면 선진리 351번지</td></tr><tr><td>본인</td><td>김본인(金本人)</td><td rowspan=\"3\">1901년 01월 01일</td><td rowspan=\"3\">010101-1****</td><td rowspan=\"3\">남</td><td rowspan=\"3\">金海</td><td rowspan=\"3\">가족사항</td><td rowspan=\"3\">구분 검부진(金父親) 1880년 02월 03일 800203-1**** 800203-1**** 남 1893년 03월 04일 930304-2**** 여 110506-2**** 여 110506-2**** 여 110506-2****</td></tr><tr><td>모</td><td>최모친(催母親)</td></tr><tr><td>배우자</td><td>김부인(金婦人)</td></tr><tr><td>자녀</td><td>김자녀(金子女)</td><td>1930년 07월 08일</td><td>300708-1****</td><td>남</td><td>金海</td><td colspan=\"2\">가족관계증명서(일반)는 가족관계등록부의 기록사항과 클럽없음을 증명합니다. 2017년 01월 18일 천산정보중앙관리소 전산운영책임관 박책임 완출한 일반증명서입니다. 등록 등에 관한 법률 제15조제2항에 따른 등록사항을</td></tr></table>",
+            "block_bbox": [
+                107,
+                128,
+                894,
+                840
+            ],
+            "block_id": 1,
+            "block_order": null,
+            "group_id": 1
+        },
+        {
+            "block_label": "text",
+            "block_content": "발급시각 : 13시 45분\n신청인 : 김본인",
+            "block_bbox": [
+                531,
+                875,
+                667,
+                932
+            ],
+            "block_id": 2,
+            "block_order": 1,
+            "group_id": 2
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 12,
+                "label": "header",
+                "score": 0.5060401558876038,
+                "coordinate": [
+                    249.6282958984375,
+                    39.66023254394531,
+                    335.08392333984375,
+                    104.12776184082031
+                ]
+            },
+            {
+                "cls_id": 21,
+                "label": "table",
+                "score": 0.9569059610366821,
+                "coordinate": [
+                    107.36166381835938,
+                    128.09002685546875,
+                    894.2694091796875,
+                    840.5437622070312
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.788774847984314,
+                "coordinate": [
+                    531.945068359375,
+                    875.6041259765625,
+                    667.580810546875,
+                    932.3729248046875
+                ]
+            }
+        ]
+    }
+}

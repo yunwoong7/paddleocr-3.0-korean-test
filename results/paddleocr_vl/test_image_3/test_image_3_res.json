@@ -1,0 +1,487 @@
+{
+    "input_path": "assets/images/test_image_3.jpg",
+    "page_index": null,
+    "page_count": null,
+    "width": 761,
+    "height": 1080,
+    "model_settings": {
+        "use_doc_preprocessor": false,
+        "use_layout_detection": true,
+        "use_chart_recognition": false,
+        "format_block_content": false,
+        "merge_layout_blocks": true,
+        "markdown_ignore_labels": [
+            "number",
+            "footnote",
+            "header",
+            "header_image",
+            "footer",
+            "footer_image",
+            "aside_text"
+        ]
+    },
+    "parsing_res_list": [
+        {
+            "block_label": "doc_title",
+            "block_content": "전세차량 계약서",
+            "block_bbox": [
+                298,
+                104,
+                496,
+                138
+            ],
+            "block_id": 0,
+            "block_order": 1,
+            "group_id": 0
+        },
+        {
+            "block_label": "text",
+            "block_content": "2000학년도 가을현장학습을 실시함에 있어 버스 전세차량을 다음과 같이 계약 체결한",
+            "block_bbox": [
+                97,
+                180,
+                690,
+                225
+            ],
+            "block_id": 1,
+            "block_order": 2,
+            "group_id": 1
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "다",
+            "block_bbox": [
+                301,
+                256,
+                320,
+                275
+            ],
+            "block_id": 2,
+            "block_order": 3,
+            "group_id": 2
+        },
+        {
+            "block_label": "text",
+            "block_content": "제1조(명칭) : OO초등학교장 OOO(를) “갑”이라 칭하고, 임차회사 “OOOO관광 OOO”을 “을”이라 칭한다.",
+            "block_bbox": [
+                92,
+                295,
+                686,
+                341
+            ],
+            "block_id": 3,
+            "block_order": 4,
+            "group_id": 3
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "제2조(전세차량조건):",
+            "block_bbox": [
+                92,
+                363,
+                240,
+                384
+            ],
+            "block_id": 4,
+            "block_order": 5,
+            "group_id": 4
+        },
+        {
+            "block_label": "text",
+            "block_content": "1. 전 세 기 간 : 2000년 0월 0일\n2. 운행 일정 : OO - OO 일원(OO, 박물관, 동물원)\n3. 차량전세요금 : 1대 250,000원 × 3대 = 750,000원\n4. 교통편 : 버스는 관광 전세버스로서 45인승 3대로 하되 자동차 종합\n보험에 가입한 차량이어야 한다.",
+            "block_bbox": [
+                104,
+                387,
+                358,
+                412
+            ],
+            "block_id": 5,
+            "block_order": 6,
+            "group_id": 5
+        },
+        {
+            "block_label": "text",
+            "block_content": "",
+            "block_bbox": [
+                102,
+                410,
+                450,
+                439
+            ],
+            "block_id": 6,
+            "block_order": 7,
+            "group_id": 5
+        },
+        {
+            "block_label": "text",
+            "block_content": "",
+            "block_bbox": [
+                102,
+                432,
+                465,
+                462
+            ],
+            "block_id": 7,
+            "block_order": 8,
+            "group_id": 5
+        },
+        {
+            "block_label": "text",
+            "block_content": "",
+            "block_bbox": [
+                101,
+                456,
+                680,
+                503
+            ],
+            "block_id": 8,
+            "block_order": 9,
+            "group_id": 5
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "제3조(차량비의 정산)",
+            "block_bbox": [
+                86,
+                523,
+                231,
+                544
+            ],
+            "block_id": 9,
+            "block_order": 10,
+            "group_id": 9
+        },
+        {
+            "block_label": "text",
+            "block_content": "1.차량전세금은“을”이 여행조건을 아무 이상없이 이수한후,“을”에게 전액 지급한다.",
+            "block_bbox": [
+                98,
+                547,
+                668,
+                582
+            ],
+            "block_id": 10,
+            "block_order": 11,
+            "group_id": 10
+        },
+        {
+            "block_label": "text",
+            "block_content": "2. 단, 여행조건을 성실히 이행치 않고 위배할 시, 제3조 1항의 차량전세금중 일부 (20%)를 지불하지 않아도 “을”은 하등의 이의를 제기할 수 없다.",
+            "block_bbox": [
+                96,
+                570,
+                675,
+                624
+            ],
+            "block_id": 11,
+            "block_order": 12,
+            "group_id": 11
+        },
+        {
+            "block_label": "paragraph_title",
+            "block_content": "제4조(운행조건)",
+            "block_bbox": [
+                81,
+                637,
+                191,
+                657
+            ],
+            "block_id": 12,
+            "block_order": 13,
+            "group_id": 12
+        },
+        {
+            "block_label": "text",
+            "block_content": "1. 운전기사의 사전교육으로 철저한 안전운행 및 제반 교통법을 준수해야 할 것이며, 사고, 고장등 모든책임은 “을”에게 있다. 이때 만일 차량고장등의 사유로 인하여 운행 불능시 30분이내에 수리또는 대차하여 운행하여야 하며 1시간 이상 경과할 경우 1시간 간 농당 계약 금액의 10%해당금액을 “갑”이 지체상금으로 징수하여도 이의를 제기할 수 없으며, 이로 인한 모든손해와 책임은 “을이 부담한다.",
+            "block_bbox": [
+                94,
+                662,
+                671,
+                781
+            ],
+            "block_id": 13,
+            "block_order": 14,
+            "group_id": 13
+        },
+        {
+            "block_label": "text",
+            "block_content": "2. 상기조항으로 인하여 물의가 야기되었을 경우 국가를당사자로하는계약에 관한법률 제27조에 의거 부정당 업자로 제재하여도 “을”은 하등의 이의를 제기할수 없다.",
+            "block_bbox": [
+                89,
+                775,
+                663,
+                833
+            ],
+            "block_id": 14,
+            "block_order": 15,
+            "group_id": 14
+        },
+        {
+            "block_label": "text",
+            "block_content": "3. “을”은 계약된 일정에 대하여 성실한 안내를 제공, 학생으로 하여금 교육적 이고도 즐겁고 보람된 여행이 되도록 최선을 다하여야 하며, 불친절, 학생들의 사기 위축등 불미스러운 일이 발생하지 않도록 한다.",
+            "block_bbox": [
+                87,
+                820,
+                665,
+                895
+            ],
+            "block_id": 15,
+            "block_order": 16,
+            "group_id": 15
+        },
+        {
+            "block_label": "text",
+            "block_content": "4. 여행도중 응급환자가 발생하였을 경우 \"을\"은 객관적으로 인정되는 최선의 필요한 방법을 취하여야 한다. 다만, 학생들의 사고 또는 체질에 의한 환자 의 의료비는 본인의 부담한다.",
+            "block_bbox": [
+                84,
+                889,
+                664,
+                957
+            ],
+            "block_id": 16,
+            "block_order": 17,
+            "group_id": 16
+        },
+        {
+            "block_label": "text",
+            "block_content": "5. 여행도중 예상치 못한 사고로 인한 “갑”의 여행계획 변동시에는 “을”의 경비 부담으로 이를 해결한 후 사후 협의하여 결정토록한다.",
+            "block_bbox": [
+                81,
+                957,
+                661,
+                1010
+            ],
+            "block_id": 17,
+            "block_order": 18,
+            "group_id": 17
+        },
+        {
+            "block_label": "text",
+            "block_content": "6. “을”의 잘못으로 인한 모든피해 발생시는 회사측에서 민형사상의 모든 책임을 부담",
+            "block_bbox": [
+                80,
+                1002,
+                659,
+                1041
+            ],
+            "block_id": 18,
+            "block_order": 19,
+            "group_id": 18
+        }
+    ],
+    "layout_det_res": {
+        "input_path": null,
+        "page_index": null,
+        "boxes": [
+            {
+                "cls_id": 6,
+                "label": "doc_title",
+                "score": 0.775708794593811,
+                "coordinate": [
+                    298.9919128417969,
+                    104.45669555664062,
+                    496.2053527832031,
+                    138.3031005859375
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9187451601028442,
+                "coordinate": [
+                    97.5821533203125,
+                    180.7480010986328,
+                    690.9149169921875,
+                    225.8500213623047
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.7434776425361633,
+                "coordinate": [
+                    301.12890625,
+                    256.5687561035156,
+                    320.295654296875,
+                    275.4840393066406
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9529922008514404,
+                "coordinate": [
+                    92.42739868164062,
+                    295.3985595703125,
+                    686.121337890625,
+                    341.26708984375
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.84806889295578,
+                "coordinate": [
+                    92.05000305175781,
+                    363.2455139160156,
+                    240.71080017089844,
+                    384.1604919433594
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9097744226455688,
+                "coordinate": [
+                    104.55029296875,
+                    387.33599853515625,
+                    358.31439208984375,
+                    412.20623779296875
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.898827314376831,
+                "coordinate": [
+                    102.79225158691406,
+                    410.0963439941406,
+                    450.66876220703125,
+                    439.0177917480469
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.8991436958312988,
+                "coordinate": [
+                    102.46662902832031,
+                    432.94146728515625,
+                    465.81109619140625,
+                    462.24786376953125
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.916083037853241,
+                "coordinate": [
+                    101.42974853515625,
+                    456.13006591796875,
+                    680.472900390625,
+                    503.74334716796875
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.846958577632904,
+                "coordinate": [
+                    86.21040344238281,
+                    523.051513671875,
+                    231.5601043701172,
+                    544.8017578125
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.5260088443756104,
+                "coordinate": [
+                    98.51840209960938,
+                    547.1458740234375,
+                    668.279052734375,
+                    582.9747314453125
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9103638529777527,
+                "coordinate": [
+                    96.50897216796875,
+                    570.4212646484375,
+                    675.3128662109375,
+                    624.8719482421875
+                ]
+            },
+            {
+                "cls_id": 17,
+                "label": "paragraph_title",
+                "score": 0.910706639289856,
+                "coordinate": [
+                    81.98396301269531,
+                    637.5101318359375,
+                    191.2757110595703,
+                    657.6849365234375
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9731813073158264,
+                "coordinate": [
+                    94.379150390625,
+                    662.1707763671875,
+                    671.533203125,
+                    781.5316162109375
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9418443441390991,
+                "coordinate": [
+                    89.07574462890625,
+                    775.2075805664062,
+                    663.865478515625,
+                    833.7915649414062
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9568178653717041,
+                "coordinate": [
+                    87.21414184570312,
+                    820.5053100585938,
+                    665.7965087890625,
+                    895.1696166992188
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9593738913536072,
+                "coordinate": [
+                    84.18978881835938,
+                    889.90283203125,
+                    664.1881103515625,
+                    957.277099609375
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9438976049423218,
+                "coordinate": [
+                    81.63436889648438,
+                    957.7634887695312,
+                    661.296142578125,
+                    1010.2133178710938
+                ]
+            },
+            {
+                "cls_id": 22,
+                "label": "text",
+                "score": 0.9101023077964783,
+                "coordinate": [
+                    80.90518188476562,
+                    1002.7633056640625,
+                    659.2298583984375,
+                    1041.2132568359375
+                ]
+            }
+        ]
+    }
+}
